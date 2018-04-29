@@ -2,7 +2,7 @@
 The primary goal of tq-asr-documizer is to convert documents into machine-processable resources. In this system, text documents are processed with these steps:
 1. Create an instance of an **IDocument** which serves as a container for all metadata, text resources, and processing state records
 2. Where paragraphs exist, create collections of **IParagraph** objects which serve as containers for metadata, processing state records, and sentences
-3. Create instances of ISentence objects for every sentence. Those serve as containers for all metadata, the sentence itself, and all processing state records.<br/>
+3. Create instances of **ISentence** objects for every sentence. Those serve as containers for all metadata, the sentence itself, and all processing state records.<br/>
 # Use Cases
 ## Batch Processing
 ### Static Collections
